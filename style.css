@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', sans-serif;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(blue, violet);
+}
+
+/* Card */
+#card {
+    width: 90%;
+    max-width: 500px;
+    background-color: rgb(241, 231, 231);
+    border-radius: 23px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Heading */
+#card h1 {
+    margin-top: 20px;
+}
+
+/* Color Box */
+#box1 {
+    height: 180px;
+    width: 180px;
+    margin: 30px auto;
+    background-color: rgb(214, 199, 199);
+    border-radius: 23px;
+}
+
+/* Counter */
+h4 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Buttons Container */
+#btn {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Buttons */
+button {
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Individual Colors */
+#red {
+    background-color: rgba(227, 14, 14, 0.749);
+}
+
+#blue {
+    background: linear-gradient(blue, dodgerblue);
+}
+
+#Green {
+    background-color: rgb(12, 171, 12);
+}
+
+#random {
+    background: linear-gradient(red, blue);
+}
+
+/* 📱 Mobile Responsive */
+
+
+
